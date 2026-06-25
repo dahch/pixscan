@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <!-- Background transparent — para usar sobre cualquier fondo oscuro -->
+
+  <!-- === EYE SHAPE === -->
+  <path fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linejoin="round"
+    d="M 60 90 Q 150 38 240 90 Q 150 142 60 90 Z"/>
+
+  <!-- Iris -->
+  <circle fill="none" stroke="#38BDF8" stroke-width="2" cx="150" cy="90" r="34"/>
+
+  <!-- Pupil -->
+  <circle fill="#38BDF8" cx="150" cy="90" r="11"/>
+
+  <!-- Scanlines -->
+  <line stroke="#38BDF8" stroke-width="1" opacity="0.35" x1="122" y1="76" x2="179" y2="76"/>
+  <line stroke="#38BDF8" stroke-width="1.2" opacity="0.6" x1="118" y1="85" x2="183" y2="85"/>
+  <line stroke="#38BDF8" stroke-width="1" opacity="0.35" x1="118" y1="94" x2="183" y2="94"/>
+  <line stroke="#38BDF8" stroke-width="1.2" opacity="0.6" x1="120" y1="103" x2="181" y2="103"/>
+  <line stroke="#38BDF8" stroke-width="1" opacity="0.35" x1="123" y1="112" x2="178" y2="112"/>
+
+  <!-- Corner brackets -->
+  <polyline fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="square" points="36,60 36,46 50,46"/>
+  <polyline fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="square" points="265,60 265,46 251,46"/>
+  <polyline fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="square" points="36,120 36,134 50,134"/>
+  <polyline fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="square" points="265,120 265,134 251,134"/>
+
+  <!-- Divider -->
+  <line x1="295" y1="55" x2="295" y2="130" stroke="#38BDF8" stroke-width="0.6" opacity="0.4"/>
+
+  <!-- Wordmark -->
+  <text x="316" y="86"
+    font-family="'SF Mono','Fira Mono','Consolas',monospace"
+    font-size="22" font-weight="400" letter-spacing="4"
+    fill="#F0F6FC">PIXEN</text>
+  <text x="316" y="112"
+    font-family="'SF Mono','Fira Mono','Consolas',monospace"
+    font-size="22" font-weight="400" letter-spacing="4"
+    fill="#38BDF8">SCAN</text>
+
+</svg>

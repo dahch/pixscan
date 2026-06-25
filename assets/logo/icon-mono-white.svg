@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+
+  <!-- Eye shape -->
+  <path fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"
+    d="M 20 128 Q 128 58 236 128 Q 128 198 20 128 Z"/>
+
+  <!-- Iris -->
+  <circle fill="none" stroke="#FFFFFF" stroke-width="3.5" cx="128" cy="128" r="44"/>
+
+  <!-- Pupil -->
+  <circle fill="#FFFFFF" cx="128" cy="128" r="14"/>
+
+  <!-- Scanlines -->
+  <line stroke="#FFFFFF" stroke-width="1.5" opacity="0.35" x1="96"  y1="111" x2="160" y2="111"/>
+  <line stroke="#FFFFFF" stroke-width="1.8" opacity="0.6"  x1="90"  y1="121" x2="166" y2="121"/>
+  <line stroke="#FFFFFF" stroke-width="1.5" opacity="0.35" x1="90"  y1="131" x2="166" y2="131"/>
+  <line stroke="#FFFFFF" stroke-width="1.8" opacity="0.6"  x1="91"  y1="141" x2="165" y2="141"/>
+  <line stroke="#FFFFFF" stroke-width="1.5" opacity="0.35" x1="96"  y1="151" x2="160" y2="151"/>
+
+  <!-- Corner brackets -->
+  <polyline fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="square"
+    points="8,88  8,72  22,72"/>
+  <polyline fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="square"
+    points="248,88 248,72 234,72"/>
+  <polyline fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="square"
+    points="8,168  8,184 22,184"/>
+  <polyline fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="square"
+    points="248,168 248,184 234,184"/>
+
+</svg>

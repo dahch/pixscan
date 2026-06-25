@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+
+  <!-- Background -->
+  <rect width="256" height="256" rx="56" fill="#0D1117"/>
+
+  <!-- Eye shape — centrado en 128,118 -->
+  <path fill="none" stroke="#38BDF8" stroke-width="4" stroke-linejoin="round"
+    d="M 30 118 Q 128 52 226 118 Q 128 184 30 118 Z"/>
+
+  <!-- Iris -->
+  <circle fill="none" stroke="#38BDF8" stroke-width="3.5" cx="128" cy="118" r="44"/>
+
+  <!-- Pupil -->
+  <circle fill="#38BDF8" cx="128" cy="118" r="14"/>
+
+  <!-- Scanlines -->
+  <line stroke="#38BDF8" stroke-width="1.5" opacity="0.3"  x1="96"  y1="101" x2="160" y2="101"/>
+  <line stroke="#38BDF8" stroke-width="1.8" opacity="0.55" x1="90"  y1="111" x2="166" y2="111"/>
+  <line stroke="#38BDF8" stroke-width="1.5" opacity="0.3"  x1="90"  y1="121" x2="166" y2="121"/>
+  <line stroke="#38BDF8" stroke-width="1.8" opacity="0.55" x1="91"  y1="131" x2="165" y2="131"/>
+  <line stroke="#38BDF8" stroke-width="1.5" opacity="0.3"  x1="96"  y1="141" x2="160" y2="141"/>
+
+  <!-- Corner brackets -->
+  <polyline fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="square"
+    points="17,82 17,68 31,68"/>
+  <polyline fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="square"
+    points="239,82 239,68 225,68"/>
+  <polyline fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="square"
+    points="17,154 17,168 31,168"/>
+  <polyline fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="square"
+    points="239,154 239,168 225,168"/>
+
+  <!-- Small wordmark -->
+  <text x="128" y="214"
+    font-family="'SF Mono','Fira Mono','Consolas',monospace"
+    font-size="20" font-weight="400" letter-spacing="4"
+    fill="#38BDF8" text-anchor="middle">PIXSCAN</text>
+
+</svg>
